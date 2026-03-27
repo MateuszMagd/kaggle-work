@@ -3,6 +3,13 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+
+# Model and data files
+*.pth
+*.h5
+*.ckpt
+
+
 # C extensions
 *.so
 
